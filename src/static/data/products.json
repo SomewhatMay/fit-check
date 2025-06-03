@@ -682,28 +682,10 @@
   "Adidas": {
     "Shirts": [
       {
-        "name": "Trefoil Regular Tee",
-        "price": 45,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/576f0074cc0442879b30991f45a68bc2_9366/trefoil-regular-tee.jpg",
-        "id": 112
-      },
-      {
         "name": "Adicolor Trefoil Boxy Tee",
         "price": 50,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/7aeef7f44e874a3b99b6edb721a7daf0_9366/adicolor-trefoil-boxy-tee.jpg",
+        "imageUrl": "https://assets.adidas.com/images/e_trim:EAEEEF/c_lpad,w_iw,h_ih/b_rgb:EAEEEF/w_180,f_auto,q_auto,fl_lossy,c_fill,g_auto/b25ad4caa15f4d418824562d868e8033_9366/Adicolor_Trefoil_Tee_Black_IU2364_000_plp_model.jpg",
         "id": 113
-      },
-      {
-        "name": "3-Stripes Long Sleeve Tee",
-        "price": 70,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/e0736f1b40264cd0b68cd7ae9a570c43_9366/3-stripes-long-sleeve-tee.jpg",
-        "id": 114
-      },
-      {
-        "name": "3-Stripes Tee",
-        "price": 45,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/d2f9c6c5d44e4384aa6c628f4a4aa16f_9366/3-stripes-tee.jpg",
-        "id": 115
       },
       {
         "name": "Future Icons Badge of Sport Tee",
@@ -714,20 +696,14 @@
       {
         "name": "3-Stripes Baby Tee",
         "price": 50,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/772f189b5319435e9f6063ce96234363_9366/3-stripes-baby-tee.jpg",
+        "imageUrl": "https://assets.adidas.com/images/e_trim:EAEEEF/c_lpad,w_iw,h_ih/b_rgb:EAEEEF/w_180,f_auto,q_auto,fl_lossy,c_fill,g_auto/ac202cf86d1943a5ac1fa010381f4ee1_9366/Simple_Tee_Black_JC8372_000_plp_model.jpg",
         "id": 117
       },
       {
         "name": "Designed for Training Tee",
         "price": 24,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/67924fbc3a1449cf9ff8d75a15b72b26_9366/designed-for-training-tee.jpg",
+        "imageUrl": "https://assets.adidas.com/images/h_640,f_auto,q_auto,fl_lossy,c_fill,g_auto/699973758c4440cdbd0fe04c8cb6f918_9366/Trefoil_Essentials_Tee_Black_JI8545_21_model.jpg",
         "id": 118
-      },
-      {
-        "name": "Trefoil Regular Tee",
-        "price": 74,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/7017fad28c7e493581eb570b3c2e544a_9366/trefoil-regular-tee.jpg",
-        "id": 119
       },
       {
         "name": "Train Essentials Minimal Branding Racerback Tank Top",
@@ -738,13 +714,13 @@
       {
         "name": "3-Stripes Long Sleeve Tee",
         "price": 57,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/2811504efa1d4f40b4c4cab9876b68b3_9366/3-stripes-long-sleeve-tee.jpg",
+        "imageUrl": "https://assets.adidas.com/images/e_trim:EAEEEF/c_lpad,w_iw,h_ih/b_rgb:EAEEEF/w_180,f_auto,q_auto,fl_lossy,c_fill,g_auto/ac202cf86d1943a5ac1fa010381f4ee1_9366/Simple_Tee_Black_JC8372_000_plp_model.jpg",
         "id": 121
       },
       {
         "name": "Adicolor Essentials Tee",
         "price": 63,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/41abfa26d7b24fcaac16d5df259db4c4_9366/adicolor-essentials-tee.jpg",
+        "imageUrl": "https://assets.adidas.com/images/e_trim:EAEEEF/c_lpad,w_iw,h_ih/b_rgb:EAEEEF/w_180,f_auto,q_auto,fl_lossy,c_fill,g_auto/ac202cf86d1943a5ac1fa010381f4ee1_9366/Simple_Tee_Black_JC8372_000_plp_model.jpg",
         "id": 122
       },
       {
@@ -766,15 +742,9 @@
         "id": 125
       },
       {
-        "name": "Trefoil Regular Tee",
-        "price": 57,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/576f0074cc0442879b30991f45a68bc2_9366/trefoil-regular-tee.jpg",
-        "id": 126
-      },
-      {
         "name": "Adicolor Trefoil Boxy Tee",
         "price": 21,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/7aeef7f44e874a3b99b6edb721a7daf0_9366/adicolor-trefoil-boxy-tee.jpg",
+        "imageUrl": "https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/16e85cda-15bc-43ec-b8c9-dd249a9bccf6/M+NK+CLUB+SS+POLO+PIQUE.png",
         "id": 127
       },
       {
@@ -786,7 +756,7 @@
       {
         "name": "3-Stripes Tee",
         "price": 70,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/d2f9c6c5d44e4384aa6c628f4a4aa16f_9366/3-stripes-tee.jpg",
+        "imageUrl": "https://assets.adidas.com/images/e_trim:EAEEEF/c_lpad,w_iw,h_ih/b_rgb:EAEEEF/w_180,f_auto,q_auto,fl_lossy,c_fill,g_auto/ac202cf86d1943a5ac1fa010381f4ee1_9366/Simple_Tee_Black_JC8372_000_plp_model.jpg",
         "id": 129
       },
       {
@@ -798,32 +768,8 @@
       {
         "name": "3-Stripes Baby Tee",
         "price": 68,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/772f189b5319435e9f6063ce96234363_9366/3-stripes-baby-tee.jpg",
+        "imageUrl": "https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/16e85cda-15bc-43ec-b8c9-dd249a9bccf6/M+NK+CLUB+SS+POLO+PIQUE.png",
         "id": 131
-      },
-      {
-        "name": "Designed for Training Tee",
-        "price": 74,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/67924fbc3a1449cf9ff8d75a15b72b26_9366/designed-for-training-tee.jpg",
-        "id": 132
-      },
-      {
-        "name": "Trefoil Regular Tee",
-        "price": 38,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/7017fad28c7e493581eb570b3c2e544a_9366/trefoil-regular-tee.jpg",
-        "id": 133
-      },
-      {
-        "name": "Train Essentials Minimal Branding Racerback Tank Top",
-        "price": 51,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/78868ee536f4442e83f2bb2cfcf37797_9366/train-essentials-minimal-branding-racerback-tank-top.jpg",
-        "id": 134
-      },
-      {
-        "name": "3-Stripes Long Sleeve Tee",
-        "price": 43,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/2811504efa1d4f40b4c4cab9876b68b3_9366/3-stripes-long-sleeve-tee.jpg",
-        "id": 135
       },
       {
         "name": "Adicolor Essentials Tee",
@@ -908,7 +854,7 @@
       {
         "name": "Tiro Wordmark Pants",
         "price": 22,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/590ddccfe7d94cd382c9afc30118da8e_9366/tiro-wordmark-pants.jpg",
+        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/3631f0eed592464e9d736f00b7df623a_9366/all-szn-french-terry-3-stripes-garment-wash-pants.jpg",
         "id": 149
       },
       {
@@ -1004,7 +950,7 @@
       {
         "name": "adidas Yoga Studio 7/8 Leggings",
         "price": 25,
-        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/631fb3f935bb472e8b67afd000826327_9366/adidas-yoga-studio-7-8-leggings.jpg",
+        "imageUrl": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/607c2e45882b474ea998af2a00af95ac_9366/adicolor-essentials-leggings-plus-size.jpg",
         "id": 165
       },
       {
